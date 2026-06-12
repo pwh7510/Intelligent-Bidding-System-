@@ -1,0 +1,43 @@
+# 本地运行数据（含 API Key、上传文件、数据库）
+data/*
+!data/.gitkeep
+
+# 业务文档（勿上传到公开仓库）
+*.docx
+*.doc
+*.pdf
+招标资料/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# IDE / 编辑器
+.idea/
+.vscode/
+*.swp
+*.swo
+.cursor/
+
+# 操作系统
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# 日志与临时文件
+*.log
+_app_body.txt
+
+# 与本项目无关的其他子目录（若在同一文件夹下）
+video-and-electromagnetism/
+
+# 旧版单文件入口备份（可选保留本地）
+# qwen_bid_gui.py.bak

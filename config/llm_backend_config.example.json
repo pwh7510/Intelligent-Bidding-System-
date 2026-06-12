@@ -1,0 +1,8 @@
+{
+  "provider": "qwen",
+  "api_key": "在此填写你的 API Key",
+  "model": "qwen-plus",
+  "timeout_connect_seconds": 30,
+  "timeout_seconds": 600,
+  "max_retries": 3
+}
